@@ -1,0 +1,7 @@
+{
+  "name": "VibeStream Pro",
+  "description": "A high-end, Spotify-inspired music explorer powered by Gemini and YouTube Music metadata, featuring animated lyrics, offline storage simulation, and a customizable Material UI.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
